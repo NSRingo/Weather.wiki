@@ -1,8 +1,8 @@
 
-> ⚠️iOS 15 至 iOS 17「天气 app」的网络请求使用的`weather-data.apple.com`，不再可以通过 MitM 改写请求。
+> ⚠️iOS 15 至 iOS 17「天气 app」的网络请求使用的`weather-data.apple.com`，不再可以通过 MitM 改写请求。  
 > ⚠️此模块已终止更新及使用。
 
-> R.I.P🪦(2021.10.16~2022.08.09)
+> R.I.P🪦(2021.10.16~2022.08.09)  
 > ⚠️最高支持
 >  * iOS 16 beta 4 (20A5328h)
 >  * iPadOS 16 beta 4 (20A5328h)
