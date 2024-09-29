@@ -156,7 +156,7 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
     * `覆写`链接: [Weather.stoverride](../raw/main/modules/Weather.stoverride " iRingo: 🌤 Weather")
 
 ### V3版
-  * 已不再更新，使用V3版需配合旧版BoxJs面板订阅:[iRingo.v3.boxjs.json](../../BoxJs/raw/main/archive/iRingo.v3.boxjs.json " iRingo")
+  * 已不再更新，使用V3版需配合旧版BoxJs面板订阅: [iRingo.v3.boxjs.json](../../BoxJs/raw/main/archive/iRingo.v3.boxjs.json " iRingo")
   * Loon:
     * 点击一键安装: [Weather.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/NSRingo/Weather/main/archive/modules/Weather.v3.plugin " iRingo for Apple Weather") 
     * `插件`链接: [Weather.plugin](../raw/main/archive/modules/Weather.v3.plugin " iRingo for Apple Weather")
