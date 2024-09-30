@@ -1,5 +1,5 @@
 
-> ⚠️iOS 15 至 iOS 17「天气 app」的网络请求使用的`weather-data.apple.com`，不再可以通过 MitM 改写请求。  
+> ⚠️iOS 15 至 iOS 17「天气 app」的使用的网络请求`weather-data.apple.com`，不再可以 MitM。  
 > ⚠️此模块已终止更新及使用。
 
 > R.I.P🪦(2021.10.16~2022.08.09)  
@@ -141,44 +141,20 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
 ```
 ⚠️苹果已通过下发远程策略，从iOS 15开始，禁止修改天气app，此模块已终止使用
 ```
-### 🆕V4版
+## 🆕V4版
   * Loon:
-    * 🆕点击一键安装: [Weather.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/NSRingo/Weather/archive/modules/Weather.plugin " iRingo: 🌤 Weather") 
+    * 🆕点击一键安装: [Weather.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/NSRingo/Weather/modules/Weather.plugin " iRingo: 🌤 Weather") 
     * `插件`链接: [Weather.plugin](../raw/main/modules/Weather.plugin " iRingo: 🌤 Weather")
   * Quantumult X:
     * 🆕点击一键安装: [Weather.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FNSRingo%2FWeather%2Fmain%2Fmodules%2FWeather.snippet%2Ctag%3D%EF%A3%BF%20iRingo%3A%20%EF%A3%BFWeather%22%5D%7D " iRingo: 🌤 Weather")
     * `重写`链接: [Weather.snippet](../raw/main/modules/Weather.snippet " iRingo: 🌤 Weather")
   * Surge(Shadowrocket):
-    * 🆕点击一键安装(Surge): [Weather.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/NSRingo/Weather/main/modules/Weather.sgmodule " iRingo: ⭕ Siri & Search")
-    * 🆕点击一键安装(Shadowrocket): [Weather.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/NSRingo/Weather/main/modules/Weather.sgmodule " iRingo: Apple Weather")
+    * 🆕点击一键安装(Surge): [Weather.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/NSRingo/Weather/main/modules/Weather.sgmodule " iRingo: 🌤 Weather")
+    * 🆕点击一键安装(Shadowrocket): [Weather.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/NSRingo/Weather/main/modules/Weather.sgmodule " iRingo: 🌤 Weather")
     * `模块`链接: [Weather.sgmodule](../raw/main/modules/Weather.sgmodule " iRingo: 🌤 Weather")
   * Stash:
+    * 🆕点击一键安装: [Weather.stoverride](https://link.stash.ws/install-override/github.com/NSRingo/Weather/main/modules/Weather.stoverride " iRingo: 🌤 Weather")
     * `覆写`链接: [Weather.stoverride](../raw/main/modules/Weather.stoverride " iRingo: 🌤 Weather")
-
-### V3版
-  * 已不再更新，使用V3版需配合旧版BoxJs面板订阅: [iRingo.v3.boxjs.json](../../BoxJs/raw/main/archive/iRingo.v3.boxjs.json " iRingo")
-  * Loon:
-    * 点击一键安装: [Weather.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/NSRingo/Weather/main/archive/modules/Weather.v3.plugin " iRingo for Apple Weather") 
-    * `插件`链接: [Weather.plugin](../raw/main/archive/modules/Weather.v3.plugin " iRingo for Apple Weather")
-  * Quantumult X:
-    * 点击一键安装: [Weather.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FNSRingo%2FWeather%2Fmain%2Farchive%2Fqxrewrite%2FWeather.v3.qxrewrite%2Ctag%3D%EF%A3%BF%20iRingo%20for%20Apple%20Weather%22%5D%7D " iRingo for Apple Weather")
-    * `重写`链接: [Weather.qxrewrite](../raw/main/archive/modules/Weather.v3.qxrewrite " iRingo for Apple Weather")
-  * Surge(Shadowrocket):
-    * 点击一键安装(Shadowrocket): [Weather.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/NSRingo/Weather/main/archive/modules/Weather.v3.sgmodule " iRingo for Apple Weather")
-    * `模块`链接: [Weather.sgmodule](../raw/main/archive/modules/Weather.v3.sgmodule " iRingo for Apple Weather")
-  * Stash:
-    * `覆写`链接: [Weather.stoverride](../raw/main/archive/modules/Weather.v3.stoverride " iRingo for Apple Weather")
-
-### V2版
-  * 已归档，不再更新，因BoxJs面板升级，也不再支持自定义数据填写，原有用户可以继续使用
-  * Loon:
-    * 空气质量数据:[Apple_Weather.plugin](../raw/main/archive/modules/Apple_Weather.plugin " Replace Apple Weather 🇺🇸US with @waqi.info")
-  * Quantumult X:
-    * 空气质量数据:[Apple_Weather.qxrewrite](../raw/main/archive/modules/Apple_Weather.qxrewrite " Replace Apple Weather with 🇺🇸US @waqi.info")
-  * Surge:
-    * 空气质量数据:[Apple_Weather.sgmodule](../raw/main/archive/modules/Apple_Weather.sgmodule " Replace Apple Weather with 🇺🇸US @waqi.info")
-    * 空气质量地图(🆕可用，可行性验证，未修正图层和坐标):[Apple_Weather_Map.sgmodule](../raw/main/archive/modules/Apple_Weather_Map.sgmodule " Replace Apple Weather Map with 🇺🇸US @waqi.info")
-    * 空气质量地图(🧪测试版，🚧施工中，不可用，修正坐标和图层):[Apple_Weather_Map.beta.sgmodule](../raw/main/archive/modules/Apple_Weather_Map.beta.sgmodule " Replace Apple Weather Map with 🇺🇸US @waqi.info")
 
 # 更新日志
 ## 🆕V4版
