@@ -138,9 +138,8 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
 - [ ] 在日志中显示坐标（Log.Location）
 
 # 安装链接
-```
-⚠️苹果已通过下发远程策略，从iOS 15开始，禁止修改天气app，此模块已终止使用
-```
+> ⚠️iOS 15 至 iOS 17「天气 app」的使用的网络请求`weather-data.apple.com`，不再可以 MitM。  
+> ⚠️此模块已终止更新及使用。
 ## 🆕V4版
   * Loon:
     * 🆕点击一键安装: [Weather.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/NSRingo/Weather/modules/Weather.plugin " iRingo: 🌤 Weather") 
