@@ -8,14 +8,14 @@
 >  * ~~macOS 13 beta 4 (22A5311f)~~
 >  * ~~tvOS 16 beta 4 (20J5344f)~~
 
-# 简介
+## 简介
   * 安装后无需任何额外配置，即可启用下列功能：
-  1.解锁全部天气数据类型（默认全解锁）
-  2.替换「空气质量」数据（默认本地换算，前日同期空气质量对比采用本地缓存）
-  3.添加「未来一小时降水强度」信息（默认数据源：气象在线）
-  4.替换空气质量地图(默认不替换)
+    * 解锁全部天气数据类型（默认全解锁）
+    * 替换「空气质量」数据（默认本地换算，前日同期空气质量对比采用本地缓存）
+    * 添加「未来一小时降水强度」信息（默认数据源：气象在线）
+    * 替换空气质量地图(默认不替换)
 
-# 功能列表
+## 功能列表
   * 解锁全部天气数据类型
     * 苹果天气APIv2：当前天气，10日天气预报，每小时天气预报，"history"，"weatherChange"，未来一小时降水强度，极端天气，空气质量，"appLocationConfig"
     * 苹果天气APIv3：当前天气，10日天气预报，每小时天气预报，"weatherChange"，未来一小时降水强度，"news"，天气警报，天气警报通知，空气质量
@@ -66,8 +66,8 @@
     * `v2`:iOS 15、iPadOS 15的天气APP、macOS 12的天气小组件
     * `v3`:iOS 16、iPadOS 16、macOS 13及以上的天气APP
 
-# 使用说明
-## 设置方法
+## 使用说明
+### 设置方法
   * 方法1: 配合`BoxJs`及订阅使用
     * 安装方法及下载链接详见: [🧰 BoxJs](../../BoxJs)
     * 使用彩云天气源必须配置令牌，请见：[彩云API](http://caiyunapp.com/api/weather_intro.html)
@@ -136,10 +136,10 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
   - [ ] 错误（error）
 - [ ] 在日志中显示坐标（Log.Location）
 
-# 安装链接
+## 安装链接
 > ⚠️iOS 15 至 iOS 17「天气 app」的使用的网络请求`weather-data.apple.com`，不再可以 MitM。  
 > ⚠️此模块已终止更新及使用。
-## 🆕V4版
+### 🆕V4版
   * Loon:
     * 🆕点击一键安装: [Weather.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/NSRingo/Weather/modules/Weather.plugin " iRingo: 🌤 Weather") 
     * `插件`链接: [Weather.plugin](../raw/main/modules/Weather.plugin " iRingo: 🌤 Weather")
@@ -154,8 +154,8 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
     * 🆕点击一键安装: [Weather.stoverride](https://link.stash.ws/install-override/github.com/NSRingo/Weather/main/modules/Weather.stoverride " iRingo: 🌤 Weather")
     * `覆写`链接: [Weather.stoverride](../raw/main/modules/Weather.stoverride " iRingo: 🌤 Weather")
 
-# 更新日志
-## 🆕V4版
+## 更新日志
+### 🆕V4版
   * v4.0.0-RC
     * 优化与修复
       1. 修复了填写WAQI token后只选择了AQI源为WAQI时无法处理WAQI数据的问题（ https://t.me/GetSomeFries/194317 ）
@@ -241,7 +241,7 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
       9. （开发者）JSDoc的类型注释不完善
       10. （开发者）Debug设置没有作用
 
-## V3版
+### V3版
   * v3.2.x
     * 功能更新
       1. 支持iOS14的「未来一小时降水强度」
@@ -281,14 +281,14 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
       2. 可替换空气质量地图，数据来源：waqi.info（此功能默认关闭）
       3. BoxJs面板更新，现在可以单独控制三个子功能开关
 
-## V2版
+### V2版
   * v2.x
     * 功能更新
       1. 天气信息可用性查询，始终返回所有功能列表（如：为原本不支持空气质量信息和下一小时降水强度的地区解锁全部功能）
       2. 同步来自🍿️ [DualSubs](https://t.me/GetSomeFriesChannel/61) 的代码结构和逻辑（优化后WAQI公共API查询时间约1秒，私有API查询时间约0.2秒）
       3. 为添加其他功能面板，提升了BoxJs的缓存结构（兼容旧版本设置，但如需更新设置，则需要重新填写）
 
-## V1版
+### V1版
   * v1.x
     * 功能更新
       1. 启用模块后，修改空气质量数据源为WAQI，标准为AQI(US)
