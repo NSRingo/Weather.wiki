@@ -46,15 +46,15 @@
     * 天气信息可用性查询，约每天首次打开天气app时触发，可以通过删除城市，删除天气app强制刷新
 
 ## 适用范围
-    - [x] 天气(`WeatherKit_Weather_iOS_Version XX.X`)
-      - [x] 未来一小时降水强度
-      - [x] 空气质量
-    - [x] 天气的`通知`(`WeatherKit_weatherd_iOS_Version`)
-      - [x] 未来一小时降水强度
-    - [x] 地图左下角的`天气`(`Maps_WeatherFoundation`)
-      - [x] 空气质量
-    - [x] 小组件(`WeatherKit_WeatherWidget_iOS_Version XX.X`,`WeatherKit_WeatherWidget_macOS_`)
-      - [x] 未来一小时降水强度
+  - [x] 天气(`WeatherKit_Weather_iOS_Version XX.X`)
+    - [x] 未来一小时降水强度
+    - [x] 空气质量
+  - [x] 天气的`通知`(`WeatherKit_weatherd_iOS_Version`)
+    - [x] 未来一小时降水强度
+  - [x] 地图左下角的`天气`(`Maps_WeatherFoundation`)
+    - [x] 空气质量
+  - [x] 小组件(`WeatherKit_WeatherWidget_iOS_Version XX.X`,`WeatherKit_WeatherWidget_macOS_`)
+    - [x] 未来一小时降水强度
 
 ## 适用版本
   * 三种来源:
