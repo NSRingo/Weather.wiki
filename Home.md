@@ -9,33 +9,33 @@
 >  * ~~tvOS 16 beta 4 (20J5344f)~~
 
 ## 简介
-* 安装后无需任何额外配置，即可启用下列功能：
-  * 解锁全部天气数据类型（默认全解锁）
-  * 替换「空气质量」数据（默认本地换算，前日同期空气质量对比采用本地缓存）
-  * 添加「未来一小时降水强度」信息（默认数据源：气象在线）
+* 安装后无需任何额外配置，即可启用下列功能: 
+  * 解锁全部天气数据类型(默认全解锁)
+  * 替换「空气质量」数据(默认本地换算，前日同期空气质量对比采用本地缓存)
+  * 添加「未来一小时降水强度」信息(默认数据源: 气象在线)
   * 替换空气质量地图(默认不替换)
 
 ## 功能列表
 * 解锁全部天气数据类型
-  * 苹果天气APIv2：当前天气，10日天气预报，每小时天气预报，"history"，"weatherChange"，未来一小时降水强度，极端天气，空气质量，"appLocationConfig"
-  * 苹果天气APIv3：当前天气，10日天气预报，每小时天气预报，"weatherChange"，未来一小时降水强度，"news"，天气警报，天气警报通知，空气质量
+  * 苹果天气APIv2: 当前天气，10日天气预报，每小时天气预报，"history"，"weatherChange"，未来一小时降水强度，极端天气，空气质量，"appLocationConfig"
+  * 苹果天气APIv3: 当前天气，10日天气预报，每小时天气预报，"weatherChange"，未来一小时降水强度，"news"，天气警报，天气警报通知，空气质量
 * 替换「空气质量」数据
-  * 前日同期空气质量对比，数据源：
-    * [World Air Quality Index Project](https://waqi.info/) （查询速度慢）
+  * 前日同期空气质量对比，数据源: 
+    * [World Air Quality Index Project](https://waqi.info/) (查询速度慢)
     * [彩云天气](https://caiyunapp.com/weather/)
-    * 本地缓存 （默认方法，对同一地点同一时间的空气质量进行缓存，需等待次日生效）
-  * 当没有空气污染数据时，调用数据源获取空气污染信息，数据源：
+    * 本地缓存 (默认方法，对同一地点同一时间的空气质量进行缓存，需等待次日生效)
+  * 当没有空气污染数据时，调用数据源获取空气污染信息，数据源: 
     * [World Air Quality Index Project](https://waqi.info/)
     * [彩云天气](https://caiyunapp.com/weather/)
     * [气象在线](https://www.weatherol.cn/index.html)
-    * 本地换算，数据源：（默认来源，使用 [WAQI InstantCast 算法](https://aqicn.org/faq/2015-03-15/air-quality-nowcast-a-beginners-guide/)）
-      * [和风天气](https://www.qweather.com)：iOS 15，iPadOS 15，macOS 12及以下版本
-      * [WeatherKit](https://developer.apple.com/cn/weatherkit/)：iOS 16，iPadOS 16，macOS 13
-* 添加「未来一小时降水强度」信息，数据源：
+    * 本地换算，数据源: (默认来源，使用 [WAQI InstantCast 算法](https://aqicn.org/faq/2015-03-15/air-quality-nowcast-a-beginners-guide/))
+      * [和风天气](https://www.qweather.com): iOS 15，iPadOS 15，macOS 12及以下版本
+      * [WeatherKit](https://developer.apple.com/cn/weatherkit/): iOS 16，iPadOS 16，macOS 13
+* 添加「未来一小时降水强度」信息，数据源: 
   * [彩云天气](https://caiyunai.com/map/)
   * [气象在线](https://www.weatherol.cn/index.html)
-* 替换「空气质量地图」数据，数据源：
-  * [World Air Quality Index Project](https://waqi.info/)（默认关闭，有图层色彩差异问题）
+* 替换「空气质量地图」数据，数据源: 
+  * [World Air Quality Index Project](https://waqi.info/)(默认关闭，有图层色彩差异问题)
 
 * 注:
   * 天气信息来源为`weather-data.apple.com`的Watch可使用本模块改写天气信息，需要在Watch上安装与代理设备相同的`CA证书`以进行MitM。
@@ -58,10 +58,10 @@
 
 ## 适用版本
 * 三种来源:
-  * `api.weather.com`:部分Watch（不可修改）
-  * `weather-data.apple.com`:iOS天气APP、macOS天气小组件、地图、部分Watch（可修改）
-  * `weather-data-origin.apple.com`:iOS天气小组件、iOS天气APP的回退查询（不确定）
-* 三种版本：
+  * `api.weather.com`:部分Watch(不可修改)
+  * `weather-data.apple.com`:iOS天气APP、macOS天气小组件、地图、部分Watch(可修改)
+  * `weather-data-origin.apple.com`:iOS天气小组件、iOS天气APP的回退查询(不确定)
+* 三种版本: 
   * `v1`:Watch、地图、iOS 14、iPadOS 14及以下的天气APP、macOS 11及以下的天气小组件
   * `v2`:iOS 15、iPadOS 15的天气APP、macOS 12的天气小组件
   * `v3`:iOS 16、iPadOS 16、macOS 13及以上的天气APP
@@ -70,7 +70,7 @@
 ### 设置方法
 * 方法1: 配合`BoxJs`及订阅使用
   * 安装方法及下载链接详见: [🧰 BoxJs](../../BoxJs/wiki)
-  * 使用彩云天气源必须配置令牌，请见：[彩云API](http://caiyunapp.com/api/weather_intro.html)
+  * 使用彩云天气源必须配置令牌，请见: [彩云API](http://caiyunapp.com/api/weather_intro.html)
   * 申请WAQI令牌请见: [Air Quality Open Data Platform API Token Request Form](https://aqicn.org/data-platform/token/cn/#/)
 * 方法2: 配合`argument`字段使用:
   * 此方法可以将相关脚本及配置固化到Loon、Surge或Stash的配置文件中
@@ -87,54 +87,54 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
 ```
 
 ## 默认设置
-- [x] 总开关（Switch）
-- [x] [下小时降水强度]修改开关（NextHour.Switch）
-- [下小时降水强度]数据源（NextHour.Source）
-  - [x] 气象在线（www.weatherol.cn）
-  - [ ] 彩云天气（专业套餐及以上）（api.caiyunapp.com）
-- [x] [空气质量]修改开关（AQI.Switch）
-- [空气质量]需要修改的标准（选中的空气质量标准会被替换。请注意各国监测的污染物种类可能有所不同，转换算法或API未必适合当地。）（AQI.Targets）
-  - [ ] 加拿大（CA AQHI）（CA.AQHI）
-  - [ ] 法国（FR ATMO）（FR.ATMO）
-  - [ ] 德国（UBA）（UBA）
-  - [ ] 印度（NAQI）（NAQI）
-  - [ ] 意大利（EU EAQI）（EU.EAQI）
-  - [ ] 墨西哥（ICARS）（ICARS）
-  - [ ] 荷兰（NL LKI）（NL.LKI）
-  - [ ] 新加坡（SG NEA）（SG.NEA）
-  - [ ] 韩国（KR CAI）（KR.CAI）
-  - [ ] 西班牙（ES MITECO）（ES.MITECO）
-  - [ ] 英国（DAQI）（DAQI）
-  - [ ] 墨西哥（ICARS）（ICARS）
-  - [ ] 美国（及日本）（EPA NowCast）（EPA_NowCast）
-  - [x] 中国（HJ 633—2012）（HJ6332012）
-- [x] [空气质量]本地替换（使用本地替换算法，将Apple数据转换为特定标准）（AQI.Local.Switch）
-- [空气质量]本地替换算法（AQI.Local.Standard）
-  - [x] WAQI InstantCast（WAQI_InstantCast）
-- [空气质量]数据源（AQI.Source）
-  - [ ] 仅使用Apple数据（Local）
-  - [x] 气象在线（www.weatherol.cn）
-  - [ ] 彩云天气（专业套餐及以上）（api.caiyunapp.com）
-  - [ ] The World Air Quality Project（api.waqi.info）
-- [x] [空气质量]对比昨日空气质量（AQI.Comparison.Switch）
-- [空气质量]数据源（AQI.Comparison.Source）
-  - [x] 仅使用缓存数据（Local）
-  - [ ] 彩云天气（个人套餐及以上）（api.caiyunapp.com）
-  - [ ] The World Air Quality Project (非常慢)（api.waqi.info）
-- [x] [开发中][空气质量地图]修改开关（Map.AQI）
-- [气象在线]HTTP请求头（APIs.WeatherOL.HTTPHeaders）：{ 'Content-Type': 'application/json' }
-- [彩云天气]HTTP请求头（APIs.ColorfulClouds.HTTPHeaders）：{ 'Content-Type': 'application/json' }
-- [彩云天气]彩云天气令牌（APIs.ColorfulClouds.Token）：
-- [x] [彩云天气]强制使用国标AQI（空气质量）（APIs.ColorfulClouds.ForceCNForAQI）
-- [ ] [彩云天气]强制使用国标AQI（对比昨日空气质量）（APIs.ColorfulClouds.ForceCNForComparison）
-- [WAQI]HTTP请求头（APIs.WAQI.HTTPHeaders）：{ 'Content-Type': 'application/json' }
-- [WAQI]WAQI令牌（APIs.WAQI.Token）：
-- 日志级别（Log.Level）
-  - [ ] 调试（debug）
-  - [x] 信息（info）
-  - [ ] 警告（warn）
-  - [ ] 错误（error）
-- [ ] 在日志中显示坐标（Log.Location）
+- [x] 总开关(Switch)
+- [x] [下小时降水强度]修改开关(NextHour.Switch)
+- [下小时降水强度]数据源(NextHour.Source)
+  - [x] 气象在线(www.weatherol.cn)
+  - [ ] 彩云天气(专业套餐及以上)(api.caiyunapp.com)
+- [x] [空气质量]修改开关(AQI.Switch)
+- [空气质量]需要修改的标准(选中的空气质量标准会被替换。请注意各国监测的污染物种类可能有所不同，转换算法或API未必适合当地。)(AQI.Targets)
+  - [ ] 加拿大(CA AQHI)(CA.AQHI)
+  - [ ] 法国(FR ATMO)(FR.ATMO)
+  - [ ] 德国(UBA)(UBA)
+  - [ ] 印度(NAQI)(NAQI)
+  - [ ] 意大利(EU EAQI)(EU.EAQI)
+  - [ ] 墨西哥(ICARS)(ICARS)
+  - [ ] 荷兰(NL LKI)(NL.LKI)
+  - [ ] 新加坡(SG NEA)(SG.NEA)
+  - [ ] 韩国(KR CAI)(KR.CAI)
+  - [ ] 西班牙(ES MITECO)(ES.MITECO)
+  - [ ] 英国(DAQI)(DAQI)
+  - [ ] 墨西哥(ICARS)(ICARS)
+  - [ ] 美国(及日本)(EPA NowCast)(EPA_NowCast)
+  - [x] 中国(HJ 633—2012)(HJ6332012)
+- [x] [空气质量]本地替换(使用本地替换算法，将Apple数据转换为特定标准)(AQI.Local.Switch)
+- [空气质量]本地替换算法(AQI.Local.Standard)
+  - [x] WAQI InstantCast(WAQI_InstantCast)
+- [空气质量]数据源(AQI.Source)
+  - [ ] 仅使用Apple数据(Local)
+  - [x] 气象在线(www.weatherol.cn)
+  - [ ] 彩云天气(专业套餐及以上)(api.caiyunapp.com)
+  - [ ] The World Air Quality Project(api.waqi.info)
+- [x] [空气质量]对比昨日空气质量(AQI.Comparison.Switch)
+- [空气质量]数据源(AQI.Comparison.Source)
+  - [x] 仅使用缓存数据(Local)
+  - [ ] 彩云天气(个人套餐及以上)(api.caiyunapp.com)
+  - [ ] The World Air Quality Project (非常慢)(api.waqi.info)
+- [x] [开发中][空气质量地图]修改开关(Map.AQI)
+- [气象在线]HTTP请求头(APIs.WeatherOL.HTTPHeaders): `{ 'Content-Type': 'application/json' }`
+- [彩云天气]HTTP请求头(APIs.ColorfulClouds.HTTPHeaders): `{ 'Content-Type': 'application/json' }`
+- [彩云天气]彩云天气令牌(APIs.ColorfulClouds.Token): 
+- [x] [彩云天气]强制使用国标AQI(空气质量)(APIs.ColorfulClouds.ForceCNForAQI)
+- [ ] [彩云天气]强制使用国标AQI(对比昨日空气质量)(APIs.ColorfulClouds.ForceCNForComparison)
+- [WAQI]HTTP请求头(APIs.WAQI.HTTPHeaders): `{ 'Content-Type': 'application/json' }`
+- [WAQI]WAQI令牌(APIs.WAQI.Token): 
+- 日志级别(Log.Level)
+  - [ ] 调试(debug)
+  - [x] 信息(info)
+  - [ ] 警告(warn)
+  - [ ] 错误(error)
+- [ ] 在日志中显示坐标(Log.Location)
 
 ## 安装链接
 ### 🆕V4版
@@ -170,28 +170,28 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
       4. 修复了WAQI AQI feed API可能无法使用的问题
       5. 修复了WAQI历史数据查找的问题
       6. 重写了查找AQI缓存的函数
-      7. 添加了和风天气的API（未完善、未启用）
-      8. （Box.js）更新了API付费需求和坐标日志的描述，移除WAQI模式选项
-      9. （开发者）现在可以使用 isNonEmptyString() 和 isObject() 进行类型检查
-      10. （开发者）toAirQuality() 现在不会限制 aqiObject.primary 的值
+      7. 添加了和风天气的API(未完善、未启用)
+      8. (Box.js)更新了API付费需求和坐标日志的描述，移除WAQI模式选项
+      9. (开发者)现在可以使用 isNonEmptyString() 和 isObject() 进行类型检查
+      10. (开发者)toAirQuality() 现在不会限制 aqiObject.primary 的值
 
 * v4.0.0-beta7
   * 优化与修复
       1. 修复了WAQI数据源无法使用的问题
-      2. 支持使用WAQI来查询历史空气质量（需更新Box.js订阅，API需三次请求，非常慢，建议针对 api.waqi.info 添加代理规则）
+      2. 支持使用WAQI来查询历史空气质量(需更新Box.js订阅，API需三次请求，非常慢，建议针对 api.waqi.info 添加代理规则)
       3. 修复了下小时降水和对比昨日空气质量数据缺失时，模块崩溃的错误
       4. 修复了WAQI作为AQI数据源且苹果无污染物数据时，无法显示主要污染物的问题
-      5. （开发者）完善类型注释
-  * 已知问题：
+      5. (开发者)完善类型注释
+  * 已知问题: 
       1. WAQI token缓存还没做
 
 * v4.0.0-beta6
   * 优化与修复
       1. 修复了WAQI API无法使用的若干问题
-      2. 添加了获取WAQI历史AQI数据的支持（但还没有启用）
+      2. 添加了获取WAQI历史AQI数据的支持(但还没有启用)
       3. 添加了日志，并可以调节日志详尽程度
       4. 在没有数据时将temporarilyUnavailable、temporarily_unavailable设置为true
-      5. （开发者）完善JSDoc类型注释
+      5. (开发者)完善JSDoc类型注释
 
 * v4.0.0-beta5
   * 优化与修复
@@ -221,23 +221,23 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
 
 * v4.0.0-beta1
   * 功能更新
-      1. 支持Apple APIv3（即正在测试中的iOS 16、iPadOS 16和macOS Ventura）
+      1. 支持Apple APIv3(即正在测试中的iOS 16、iPadOS 16和macOS Ventura)
       2. 支持本地换算AQI标准
-      3. 支持对比昨日空气质量状况（本地缓存或彩云天气的历史数据）
+      3. 支持对比昨日空气质量状况(本地缓存或彩云天气的历史数据)
       4. 对降水强度的判断更加精确
       5. 修复了降水即将开始却显示为降水即将停止的bug
       6. 气象在线不再实时更新降水数据，脚本会自动筛选过期数据
-  * 已知问题：
+  * 已知问题: 
       1. iOS 14无法使用
-      2. （下小时降水）仅将彩云天气作为数据源时，无法正常显示降水状态
-      3. （下小时降水）如果只能从API得到一个数据，脚本会超时崩溃
+      2. (下小时降水)仅将彩云天气作为数据源时，无法正常显示降水状态
+      3. (下小时降水)如果只能从API得到一个数据，脚本会超时崩溃
       4. 空气质量的修改目标只有中国和美国
       5. 本地换算的AQI虽然使用了WAQI算法，但是与WAQI略有差距
       6. 气象在线和彩云天气作为AQI数据源时，logo无法正常显示
       7. WAQI的模式切换功能不起作用
       8. 仍不支持修改空气质量地图、一小时预报降水地图
-      9. （开发者）JSDoc的类型注释不完善
-      10. （开发者）Debug设置没有作用
+      9. (开发者)JSDoc的类型注释不完善
+      10. (开发者)Debug设置没有作用
 
 ### V3版
 * v3.2.x
@@ -251,7 +251,7 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
       5. 将outputNextHour的function置于末端
       6. 分离降水量等级换算功能
       7. 分离每分钟降水数据生成功能
-      8. 重构了天气摘要生成功能，现在应该可以正常通知（最后一次抓取数据）80分钟内的降水
+      8. 重构了天气摘要生成功能，现在应该可以正常通知(最后一次抓取数据)80分钟内的降水
 
 * v3.1.5
   * 功能更新
@@ -275,16 +275,16 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
 
 * v3.0.0
   * 功能更新
-      1. 添加「未来一小时降水强度」信息和通知功能，数据来源：气象在线（需iOS15及更高版本）
-      2. 可替换空气质量地图，数据来源：waqi.info（此功能默认关闭）
+      1. 添加「未来一小时降水强度」信息和通知功能，数据来源: 气象在线(需iOS15及更高版本)
+      2. 可替换空气质量地图，数据来源: waqi.info(此功能默认关闭)
       3. BoxJs面板更新，现在可以单独控制三个子功能开关
 
 ### V2版
 * v2.x
   * 功能更新
-      1. 天气信息可用性查询，始终返回所有功能列表（如：为原本不支持空气质量信息和下一小时降水强度的地区解锁全部功能）
-      2. 同步来自🍿️ [DualSubs](https://t.me/GetSomeFriesChannel/61) 的代码结构和逻辑（优化后WAQI公共API查询时间约1秒，私有API查询时间约0.2秒）
-      3. 为添加其他功能面板，提升了BoxJs的缓存结构（兼容旧版本设置，但如需更新设置，则需要重新填写）
+      1. 天气信息可用性查询，始终返回所有功能列表(如: 为原本不支持空气质量信息和下一小时降水强度的地区解锁全部功能)
+      2. 同步来自🍿️ [DualSubs](https://t.me/GetSomeFriesChannel/61) 的代码结构和逻辑(优化后WAQI公共API查询时间约1秒，私有API查询时间约0.2秒)
+      3. 为添加其他功能面板，提升了BoxJs的缓存结构(兼容旧版本设置，但如需更新设置，则需要重新填写)
 
 ### V1版
 * v1.x
