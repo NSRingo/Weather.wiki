@@ -69,7 +69,7 @@
 ## 使用说明
 ### 设置方法
   * 方法1: 配合`BoxJs`及订阅使用
-    * 安装方法及下载链接详见: [🧰 BoxJs](../../BoxJs)
+    * 安装方法及下载链接详见: [🧰 BoxJs](../../BoxJs/wiki)
     * 使用彩云天气源必须配置令牌，请见：[彩云API](http://caiyunapp.com/api/weather_intro.html)
     * 申请WAQI令牌请见: [Air Quality Open Data Platform API Token Request Form](https://aqicn.org/data-platform/token/cn/#/)
   * 方法2: 配合`argument`字段使用:
@@ -156,7 +156,7 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
 ### 🆕V4版
   * v4.0.0-RC
     * 优化与修复
-      1. 修复了填写WAQI token后只选择了AQI源为WAQI时无法处理WAQI数据的问题（ https://t.me/GetSomeFries/194317 ）
+      1. 修复了填写WAQI token后只选择了AQI源为WAQI时无法处理WAQI数据的[问题](https://t.me/GetSomeFries/194317)
       2. 给彩云天气和气象在线裁了个logo
       3. 删除了和风天气的API
       4. 从旧版升级到新版会收到重新设置的提示
