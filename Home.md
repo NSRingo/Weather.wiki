@@ -1,3 +1,4 @@
+<!--ignore:start-->
 > ⚠️  以通过推送安全响应更新，禁止 MitM iOS 15 至 iOS 18「天气 app」所使用的`weather-data.apple.com`的网络请求。  
 > ⚠️此模块已停止更新。  
 
@@ -7,6 +8,7 @@
 >  * ~~iPadOS 16 beta 4 (20A5328h)~~
 >  * ~~macOS 13 beta 4 (22A5311f)~~
 >  * ~~tvOS 16 beta 4 (20J5344f)~~
+<!--ignore:end-->
 
 ## 简介
 * 安装后无需任何额外配置，即可启用下列功能: 
