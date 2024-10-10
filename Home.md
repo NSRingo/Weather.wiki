@@ -136,6 +136,7 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
   - [ ] 错误(error)
 - [ ] 在日志中显示坐标(Log.Location)
 
+<!--ignore:start-->
 ## 安装链接
 ### 🆕V4版
 * Loon:
@@ -151,6 +152,7 @@ Mode=WAQI Private&Location=City&VerifyMode=Token&Token=你的私钥
 * Stash:
   * 🆕点击一键安装: [Weather.stoverride](https://link.stash.ws/install-override/github.com/NSRingo/Weather/main/modules/Weather.stoverride " iRingo: 🌤 Weather")
   * `覆写`链接: [Weather.stoverride](../raw/main/modules/Weather.stoverride " iRingo: 🌤 Weather")
+<!--ignore:end-->
 
 ## 更新日志
 ### 🆕V4版
